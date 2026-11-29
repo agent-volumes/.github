@@ -58,6 +58,9 @@ allow-licenses:
   - Python-2.0 # Python Software Foundation License - permissive
   - PHP-3.01 # PHP License v3.01 - permissive
   - Ruby # Ruby License - permissive
+  - LicenseRef-scancode-google-patent-license-golang # Google patent license for Go standard library dependencies (BSD-3-Clause + patent grant)
+  # Source-available licenses (allowed only where their restrictions do not apply to our usage)
+  - Elastic-2.0 # Elastic License 2.0 - permits use/copy/modify; only restricts offering the software itself as a managed service.
 
 # Deny-list approach (alternative to allow-licenses)
 # Use ONLY ONE of: allow-licenses OR deny-licenses
@@ -186,3 +189,9 @@ retry-on-snapshot-warnings-timeout: 120
 #   - Set default severity: moderate
 #   - Enabled OpenSSF Scorecard integration
 #   - Added comprehensive documentation
+#
+# 12026-11-30: Added Elastic-2.0 and LicenseRef-scancode-google-patent-license-golang to allow-licenses
+#   - Elastic-2.0: Unblocks npm/mint documentation tooling in agent-volumes-spec (run 46133204803);
+#     managed-service restriction does not apply to our documentation build usage
+#   - LicenseRef-scancode-google-patent-license-golang: Added as a general language-specific allowed
+#     license for Go standard library dependencies; not prompted by an actual org failure

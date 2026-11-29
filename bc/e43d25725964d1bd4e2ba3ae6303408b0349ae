@@ -1,0 +1,19 @@
+docs/CODE_OF_CONDUCT.de.md
+  s_a3107d70bb0467::t_15c7d9298fbd35 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bce43d25725964d1bd4e2ba3ae6303408b0349ae",
+  "prompts": {},
+  "sessions": {
+    "s_a3107d70bb0467": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dd852e589ffeSaYzd8TeV2r4hh",
+        "model": "unknown"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+AGENTS.md
+  s_fd95a40bfda03a::t_815e3549c69070 26
+  s_d6e801f244e3cb::t_d337ea07460743 42-50
+docs/AGENTS.md
+  s_d6e801f244e3cb::t_d337ea07460743 11-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "87efb8cfc6b3683d2ec6c03c754c24846dd27ad7",
+  "prompts": {},
+  "sessions": {
+    "s_d6e801f244e3cb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dd84ebd33ffe9gBeuQRt2zf7i9",
+        "model": "unknown"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    },
+    "s_fd95a40bfda03a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dd8509c37ffefCXh9o3rtGqMvg",
+        "model": "gpt-6-luna-fast"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}

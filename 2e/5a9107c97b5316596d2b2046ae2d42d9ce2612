@@ -1,0 +1,19 @@
+docs/CODE_OF_CONDUCT.bn.md
+  s_a3107d70bb0467::t_8cda7d11daf91a 17-21,25-26,28-29,41-42,44-47,49-52,57-62,66-67,72-76,80-82,87-88,91-95,97-98,101-102,104-105,107-108,111-112,116-119,126-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2e5a9107c97b5316596d2b2046ae2d42d9ce2612",
+  "prompts": {},
+  "sessions": {
+    "s_a3107d70bb0467": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dd852e589ffeSaYzd8TeV2r4hh",
+        "model": "unknown"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}

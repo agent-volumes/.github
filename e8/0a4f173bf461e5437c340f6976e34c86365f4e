@@ -1,0 +1,25 @@
+.github/workflows/AGENTS.md
+  s_2f972ef8f1c636::t_5957cc076d698b 10-14,39-40
+  s_2f972ef8f1c636::t_7a98f4a89d7ba4 15-20
+README.md
+  s_2f972ef8f1c636::t_46583f6a16f10b 440-443
+  s_2f972ef8f1c636::t_830a500d93e2aa 9
+  s_2f972ef8f1c636::t_9bdb7cec3e130e 368,370-371,378-381
+  s_2f972ef8f1c636::t_7a98f4a89d7ba4 78-86,145-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e80a4f173bf461e5437c340f6976e34c86365f4e",
+  "prompts": {},
+  "sessions": {
+    "s_2f972ef8f1c636": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dd7927445ffeyOVRgyVlIRnR9f",
+        "model": "unknown"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}

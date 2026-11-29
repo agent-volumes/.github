@@ -5,7 +5,7 @@
 [English](../CODE_OF_CONDUCT.md) | 한국어 | [简体中文](CODE_OF_CONDUCT.zh-cn.md) |
 [日本語](CODE_OF_CONDUCT.ja.md) | [Español](CODE_OF_CONDUCT.es.md) |
 [Deutsch](CODE_OF_CONDUCT.de.md) | [Français](CODE_OF_CONDUCT.fr.md) |
-[বাংলা](CODE_OF_CONDUCT.bn.md) | [Magyar](CODE_OF_CONDUCT.hu.md)
+[Čeština](CODE_OF_CONDUCT.cs.md) | [Magyar](CODE_OF_CONDUCT.hu.md) | [বাংলা](CODE_OF_CONDUCT.bn.md)
 
 </div>
 

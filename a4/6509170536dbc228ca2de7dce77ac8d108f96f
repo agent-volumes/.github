@@ -1,0 +1,18 @@
+bun.lock
+  h_495200fbbeca45 8,27-28
+bunfig.toml
+  h_495200fbbeca45 1-22
+package.json
+  h_495200fbbeca45 2-14,30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a46509170536dbc228ca2de7dce77ac8d108f96f",
+  "prompts": {},
+  "humans": {
+    "h_495200fbbeca45": {
+      "author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}

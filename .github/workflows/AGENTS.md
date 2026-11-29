@@ -1,7 +1,5 @@
 # .github/workflows KNOWLEDGE BASE
 
-**Generated:** 12026-05-04
-
 ## OVERVIEW
 
 Reusable and local CI workflows for security scanning, dependency review, and repository lint/format
@@ -9,16 +7,17 @@ quality. Designed for org-wide consumption via `workflow_call`.
 
 ## WHERE TO LOOK
 
-| Workflow                  | File                             | Purpose                                 | Reusable |
-| ------------------------- | -------------------------------- | --------------------------------------- | -------- |
-| Lint and Format           | `lint-and-format.yml`            | Lint/format checks on PR/push to `main` | No       |
-| OSV Scanner Smoke         | `osv-scanner-smoke.yml`          | Validates OSV integration in this repo  | No       |
-| OSV Scanner PR            | `osv-scanner-pr-reusable.yml`    | PR diff vulnerability scans             | Yes      |
-| OSV Scanner Full          | `osv-scanner-full-reusable.yml`  | Full repo vulnerability scans           | Yes      |
-| Dependency Review         | `dependency-review-reusable.yml` | PR dependency vuln + license checks     | Yes      |
-| Scorecard                 | `scorecard-reusable.yml`         | OpenSSF Scorecard analysis              | Yes      |
-| Scorecard (local)         | `scorecard.yml`                  | Invokes reusable scorecard workflow     | No       |
-| Dependency Review (local) | `dependency-review.yml`          | Invokes reusable dependency review      | No       |
+| Workflow                  | File                             | Purpose                                          | Reusable |
+| ------------------------- | -------------------------------- | ------------------------------------------------ | -------- |
+| Lint                      | `lint.yml`                       | Markdown lint checks on PR/push to `main`        | No       |
+| autofix.ci                | `autofix.yml`                    | Auto-fixes formatting and regenerates SVG assets | No       |
+| OSV Scanner Smoke         | `osv-scanner-smoke.yml`          | Validates OSV integration in this repo           | No       |
+| OSV Scanner PR            | `osv-scanner-pr-reusable.yml`    | PR diff vulnerability scans                      | Yes      |
+| OSV Scanner Full          | `osv-scanner-full-reusable.yml`  | Full repo vulnerability scans                    | Yes      |
+| Dependency Review         | `dependency-review-reusable.yml` | PR dependency vuln + license checks              | Yes      |
+| Scorecard                 | `scorecard-reusable.yml`         | OpenSSF Scorecard analysis                       | Yes      |
+| Scorecard (local)         | `scorecard.yml`                  | Invokes reusable scorecard workflow              | No       |
+| Dependency Review (local) | `dependency-review.yml`          | Invokes reusable dependency review               | No       |
 
 ## CONVENTIONS
 
@@ -37,4 +36,5 @@ quality. Designed for org-wide consumption via `workflow_call`.
 
 - `osv-scanner-full-reusable.yml` line ~51: `continue-on-error: true` on the scanner step — can mask
   scan failures. Pair with `fail-on-vuln` downstream or remove.
-- Do not convert `lint-and-format.yml` to reusable — tightly coupled to this repo's Bun toolchain.
+- Do not convert `lint.yml` or `autofix.yml` to reusable — tightly coupled to this repo's Bun
+  toolchain. `autofix.yml` additionally requires the autofix.ci GitHub App.

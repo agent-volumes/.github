@@ -6,7 +6,7 @@
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg)](https://github.com/agent-volumes/.github/blob/main/CODE_OF_CONDUCT.md)
 [![GitHub issues](https://img.shields.io/badge/issue_tracking-GitHub-blue.svg)](https://github.com/agent-volumes/.github/issues)
 
-[![Repository Lint and Format](https://github.com/agent-volumes/.github/actions/workflows/lint-and-format.yml/badge.svg)](https://github.com/agent-volumes/.github/actions/workflows/lint-and-format.yml)
+[![Lint](https://github.com/agent-volumes/.github/actions/workflows/lint.yml/badge.svg)](https://github.com/agent-volumes/.github/actions/workflows/lint.yml)
 [![CodeQL](https://github.com/agent-volumes/.github/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/agent-volumes/.github/actions/workflows/github-code-scanning/codeql)
 [![Dependency Review](https://github.com/agent-volumes/.github/actions/workflows/dependency-review.yml/badge.svg)](https://github.com/agent-volumes/.github/actions/workflows/dependency-review.yml)
 [![OSV Scanner Smoke](https://github.com/agent-volumes/.github/actions/workflows/osv-scanner-smoke.yml/badge.svg)](https://github.com/agent-volumes/.github/actions/workflows/osv-scanner-smoke.yml)
@@ -75,14 +75,15 @@ The Code of Conduct is available in multiple languages:
 
 ### CI/CD Workflows
 
-| Workflow                   | File                                                                                                     | Purpose                                                                               | Reusable |
-| -------------------------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | :------: |
-| Repository Lint and Format | [`.github/workflows/lint-and-format.yml`](./.github/workflows/lint-and-format.yml)                       | Automated linting and formatting checks for Markdown, config, workflow, and SVG files |    No    |
-| Dependency Review          | [`.github/workflows/dependency-review-reusable.yml`](./.github/workflows/dependency-review-reusable.yml) | Reusable workflow for PR dependency vulnerability and license checks                  |   Yes    |
-| Scorecard                  | [`.github/workflows/scorecard-reusable.yml`](./.github/workflows/scorecard-reusable.yml)                 | Reusable workflow for OpenSSF Scorecard supply-chain security analysis                |   Yes    |
-| OSV Scanner PR             | [`.github/workflows/osv-scanner-pr-reusable.yml`](./.github/workflows/osv-scanner-pr-reusable.yml)       | Reusable workflow for PR diff vulnerability scans                                     |   Yes    |
-| OSV Scanner Full           | [`.github/workflows/osv-scanner-full-reusable.yml`](./.github/workflows/osv-scanner-full-reusable.yml)   | Reusable workflow for full repository vulnerability scans                             |   Yes    |
-| OSV Scanner Smoke          | [`.github/workflows/osv-scanner-smoke.yml`](./.github/workflows/osv-scanner-smoke.yml)                   | Validates OSV Scanner integration in this repository                                  |    No    |
+| Workflow          | File                                                                                                     | Purpose                                                                                         | Reusable |
+| ----------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | :------: |
+| Lint              | [`.github/workflows/lint.yml`](./.github/workflows/lint.yml)                                             | Markdown lint checks for this repository                                                        |    No    |
+| autofix.ci        | [`.github/workflows/autofix.yml`](./.github/workflows/autofix.yml)                                       | Auto-fixes formatting and regenerates optimized SVG assets via [autofix.ci](https://autofix.ci) |    No    |
+| Dependency Review | [`.github/workflows/dependency-review-reusable.yml`](./.github/workflows/dependency-review-reusable.yml) | Reusable workflow for PR dependency vulnerability and license checks                            |   Yes    |
+| Scorecard         | [`.github/workflows/scorecard-reusable.yml`](./.github/workflows/scorecard-reusable.yml)                 | Reusable workflow for OpenSSF Scorecard supply-chain security analysis                          |   Yes    |
+| OSV Scanner PR    | [`.github/workflows/osv-scanner-pr-reusable.yml`](./.github/workflows/osv-scanner-pr-reusable.yml)       | Reusable workflow for PR diff vulnerability scans                                               |   Yes    |
+| OSV Scanner Full  | [`.github/workflows/osv-scanner-full-reusable.yml`](./.github/workflows/osv-scanner-full-reusable.yml)   | Reusable workflow for full repository vulnerability scans                                       |   Yes    |
+| OSV Scanner Smoke | [`.github/workflows/osv-scanner-smoke.yml`](./.github/workflows/osv-scanner-smoke.yml)                   | Validates OSV Scanner integration in this repository                                            |    No    |
 
 ## How Organization-Wide Files Work
 
@@ -141,14 +142,15 @@ repositories can call these workflows with a single `uses:` line.
 
 ### Which Workflows Are Reusable
 
-| Workflow          | Reusable | Reason                                                                     |
-| :---------------- | :------: | :------------------------------------------------------------------------- |
-| OSV Scanner PR    |   Yes    | Standard scan behavior across all repositories                             |
-| OSV Scanner Full  |   Yes    | Standard full repository scan behavior                                     |
-| Dependency Review |   Yes    | Centralized policy with per-repo overrides                                 |
-| Scorecard         |   Yes    | Standardized supply-chain security analysis                                |
-| Lint and Format   |    No    | Tightly coupled to this repo's Bun/Prettier/markdownlint/SVG tooling setup |
-| OSV Scanner Smoke |    No    | Repository-specific validation of the reusable OSV workflows               |
+| Workflow          | Reusable | Reason                                                         |
+| :---------------- | :------: | :------------------------------------------------------------- |
+| OSV Scanner PR    |   Yes    | Standard scan behavior across all repositories                 |
+| OSV Scanner Full  |   Yes    | Standard full repository scan behavior                         |
+| Dependency Review |   Yes    | Centralized policy with per-repo overrides                     |
+| Scorecard         |   Yes    | Standardized supply-chain security analysis                    |
+| Lint              |    No    | Tightly coupled to this repo's Bun/markdownlint tooling setup  |
+| autofix.ci        |    No    | Tightly coupled to this repo's Bun/Prettier/SVGO tooling setup |
+| OSV Scanner Smoke |    No    | Repository-specific validation of the reusable OSV workflows   |
 
 ### OSV Scanner Reusable Workflow
 
@@ -363,18 +365,20 @@ jobs:
       repo-token: ${{ secrets.SCORECARD_TOKEN }}
 ```
 
-### Why Lint and Format Is Not Reusable
+### Why Lint and autofix.ci Are Not Reusable
 
-The `lint-and-format.yml` workflow is intentionally not provided as a reusable workflow because it
-is tightly coupled to this repository's specific tooling stack:
+The `lint.yml` and `autofix.yml` workflows are intentionally not provided as reusable workflows
+because they are tightly coupled to this repository's specific tooling stack:
 
 - **Package manager**: Uses `bun` with `bun.lock`
 - **Linting tools**: Assumes `markdownlint-cli2`, `prettier`, `@prettier/plugin-xml`, and `svgo` are
   installed via `package.json`
 - **Configuration files**: Expects `.markdownlint-cli2.jsonc`, `.prettierrc`, and `svgo.config.mjs`
   to exist at repository root
-- **Scripts**: Calls `bun run format:check`, `bun run lint:md`, and `bun run format:svg:check` which
-  are defined in this repo's `package.json`
+- **Scripts**: Calls `bun run lint:md`, `bun run format`, and `bun run svg:optimize` which are
+  defined in this repo's `package.json`
+- **Auto-fixing**: `autofix.yml` requires the [autofix.ci](https://autofix.ci) GitHub App to be
+  installed on the repository
 
 Consumer repositories using different package managers (npm, yarn, pnpm) or different linting
 configurations should implement their own repository linting workflow tailored to their stack.
@@ -433,8 +437,10 @@ bunx lefthook run pre-commit
 
 #### CI/CD
 
-Pull requests and pushes to `main` that modify Markdown, YAML, JSON/JSONC, JavaScript config,
-workflow, or source SVG files trigger automated linting and formatting checks via GitHub Actions.
+Pull requests and pushes to `main` that modify Markdown files trigger Markdown lint checks via the
+`lint.yml` workflow. Changes to Markdown, YAML, JSON/JSONC, JavaScript config, workflow, or source
+SVG files are automatically formatted (and optimized SVG assets regenerated) by the `autofix.yml`
+workflow via [autofix.ci](https://autofix.ci), which commits the fixes back to the branch.
 
 ### SVG Optimization
 

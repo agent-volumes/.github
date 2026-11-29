@@ -1,6 +1,6 @@
 <div align="center">
 
-# Verhaltenskodex des „Contributor Covenant 3.0“
+# Contributor Covenant 3.0 (deutsche Übersetzung)
 
 [English](../CODE_OF_CONDUCT.md) | [한국어](CODE_OF_CONDUCT.ko.md) |
 [简体中文](CODE_OF_CONDUCT.zh-cn.md) | [日本語](CODE_OF_CONDUCT.ja.md) |

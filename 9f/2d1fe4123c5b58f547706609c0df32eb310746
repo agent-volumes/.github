@@ -1,0 +1,21 @@
+.github/workflows/lint.yml
+  s_2f972ef8f1c636::t_88fc978bf4b469 1-49
+.github/workflows/autofix.yml
+  s_2f972ef8f1c636::t_2c1b5fb3061163 1-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9f2d1fe4123c5b58f547706609c0df32eb310746",
+  "prompts": {},
+  "sessions": {
+    "s_2f972ef8f1c636": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dd7927445ffeyOVRgyVlIRnR9f",
+        "model": "unknown"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}

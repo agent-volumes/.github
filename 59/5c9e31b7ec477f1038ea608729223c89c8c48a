@@ -1,0 +1,19 @@
+docs/CODE_OF_CONDUCT.de.md
+  s_7fe6fde2e1b8ba::t_3c5a3ed1feb7cd 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "595c9e31b7ec477f1038ea608729223c89c8c48a",
+  "prompts": {},
+  "sessions": {
+    "s_7fe6fde2e1b8ba": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dd8412a59ffeXhzRcLYX5L6diK",
+        "model": "gpt-6-luna-fast"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}

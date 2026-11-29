@@ -1,0 +1,37 @@
+docs/CODE_OF_CONDUCT.cs.md
+  s_4f3802d5432856::t_56ff353ebc8ce6 3
+  s_d6e801f244e3cb::t_d337ea07460743 5-150
+  s_f3534548843a1e::t_f46e07e16955e6 1-2,4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4855a172380915e27e0052702a505ea83881a1ce",
+  "prompts": {},
+  "sessions": {
+    "s_4f3802d5432856": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dd85a409effeK0ugW9K3cQftkw",
+        "model": "unknown"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    },
+    "s_d6e801f244e3cb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dd84ebd33ffe9gBeuQRt2zf7i9",
+        "model": "unknown"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    },
+    "s_f3534548843a1e": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dd84ebd33ffe9gBeuQRt2zf7i9",
+        "model": "k3.1-pro"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}

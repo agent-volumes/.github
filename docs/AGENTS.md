@@ -1,7 +1,5 @@
 # docs KNOWLEDGE BASE
 
-**Generated:** 12026-05-04
-
 ## OVERVIEW
 
 Translated community health files and security policy documentation.

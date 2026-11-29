@@ -1,0 +1,22 @@
+.github/dependency-review-config.yml
+  s_2f972ef8f1c636::t_88a72aa09dcd8e 193-197
+  s_2f972ef8f1c636::t_6f1cc901a0ed13 62-63
+  s_2f972ef8f1c636::t_d00f68f89dd26d 192
+  s_2f972ef8f1c636::t_b3e728724a83de 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bd03bfcce876b88f73ebc9bcaf8a261a159c31e1",
+  "prompts": {},
+  "sessions": {
+    "s_2f972ef8f1c636": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_dd7927445ffeyOVRgyVlIRnR9f",
+        "model": "unknown"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}

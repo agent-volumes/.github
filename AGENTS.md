@@ -23,7 +23,7 @@ that lack their own copies.
 │   ├── ISSUE_TEMPLATE/     # Issue forms (routing, policy, governance)
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── docs/
-│   ├── CODE_OF_CONDUCT.*.md   # Translations (ko, zh-cn, de, fr)
+│   ├── CODE_OF_CONDUCT.*.md   # Translations (ko, zh-cn, ja, es, de, fr, cs, hu, bn)
 │   ├── issue-routing.md       # Routing reference
 │   ├── labels.md              # Label taxonomy
 │   └── security/              # Security policy docs
@@ -39,15 +39,15 @@ that lack their own copies.
 
 ## WHERE TO LOOK
 
-| Task                     | Location                               | Notes                                         |
-| ------------------------ | -------------------------------------- | --------------------------------------------- |
-| Add/modify CI workflow   | `.github/workflows/`                   | Reusable workflows consumed by other repos    |
-| Update org health files  | Root (`CODE_OF_CONDUCT.md`, etc.)      | Auto-inherited by all org repos               |
-| Translate CoC            | `docs/CODE_OF_CONDUCT.<lang>.md`       | Korean, Chinese, German, French               |
-| Security policy docs     | `docs/security/`                       | SLSA, workflow hardening, dependency security |
-| Org branding             | `assets/logo/`                         | Banner + square variants, light/dark themes   |
-| Dependency review config | `.github/dependency-review-config.yml` | Centralized allow-list + severity policy      |
-| PR template              | `.github/PULL_REQUEST_TEMPLATE.md`     | Auto-applied to all org PRs                   |
+| Task                     | Location                               | Notes                                                                                    |
+| ------------------------ | -------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Add/modify CI workflow   | `.github/workflows/`                   | Reusable workflows consumed by other repos                                               |
+| Update org health files  | Root (`CODE_OF_CONDUCT.md`, etc.)      | Auto-inherited by all org repos                                                          |
+| Translate CoC            | `docs/CODE_OF_CONDUCT.<lang>.md`       | Korean, Simplified Chinese, Japanese, Spanish, German, French, Czech, Hungarian, Bengali |
+| Security policy docs     | `docs/security/`                       | SLSA, workflow hardening, dependency security                                            |
+| Org branding             | `assets/logo/`                         | Banner + square variants, light/dark themes                                              |
+| Dependency review config | `.github/dependency-review-config.yml` | Centralized allow-list + severity policy                                                 |
+| PR template              | `.github/PULL_REQUEST_TEMPLATE.md`     | Auto-applied to all org PRs                                                              |
 
 ## CONVENTIONS
 

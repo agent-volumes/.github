@@ -51,8 +51,9 @@ The Code of Conduct is available in multiple languages:
 | Español (Spanish)             | [`docs/CODE_OF_CONDUCT.es.md`](./docs/CODE_OF_CONDUCT.es.md)       |
 | Deutsch (German)              | [`docs/CODE_OF_CONDUCT.de.md`](./docs/CODE_OF_CONDUCT.de.md)       |
 | Français (French)             | [`docs/CODE_OF_CONDUCT.fr.md`](./docs/CODE_OF_CONDUCT.fr.md)       |
-| বাংলা (Bengali)               | [`docs/CODE_OF_CONDUCT.bn.md`](./docs/CODE_OF_CONDUCT.bn.md)       |
+| Čeština (Czech)               | [`docs/CODE_OF_CONDUCT.cs.md`](./docs/CODE_OF_CONDUCT.cs.md)       |
 | Magyar (Hungarian)            | [`docs/CODE_OF_CONDUCT.hu.md`](./docs/CODE_OF_CONDUCT.hu.md)       |
+| বাংলা (Bengali)               | [`docs/CODE_OF_CONDUCT.bn.md`](./docs/CODE_OF_CONDUCT.bn.md)       |
 
 ### Issue and PR Templates
 
